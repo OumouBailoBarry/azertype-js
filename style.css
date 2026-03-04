@@ -1,0 +1,55 @@
+h1{
+    color: rgb(165, 18, 18);
+}
+h3,header p{
+    color:  rgb(210, 84, 10);
+}
+main,footer{
+    background-color: rgb(210, 84, 10);
+}
+main{
+    height: 300px;
+    width: 450px;
+   margin: 0 auto; 
+}
+body{
+    text-align: center;
+    color: white;
+}
+.zonePropositions{
+    background-color: white;
+    color: rgb(210, 84, 10);
+    border-radius: 30px;
+    margin: 0 auto;
+    width: 80% ;
+    height: 50px;
+    text-align: center;
+}
+.zoneSaisie input{
+    width:60%;
+    border-radius: 15px;
+    height: 20px;
+    border-color: white;
+    border: none;
+}
+#btnValiderMot,button{
+    background-color: white;
+    color:  rgb(210, 84, 10);
+    border-radius: 8px;
+    border-color: white;
+    height: 25px;
+    width: 15%;
+    border: none;
+}
+form{
+    background-color: rgb(243, 124, 103);
+    width: 450px;
+    height: 300px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+form
+
