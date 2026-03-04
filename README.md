@@ -1,6 +1,6 @@
 # ⌨️ AzerType — Application de Dactylographie
 
-Application web interactive pour améliorer sa vitesse de frappe au clavier, développée dans le cadre d'un projet de L2 Informatique.
+Application web interactive pour améliorer sa vitesse de frappe au clavier, développée dans le cadre d'un projet de L3 MIAGE.
 
 ## 📋 Description
 
