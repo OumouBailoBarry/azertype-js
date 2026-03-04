@@ -37,7 +37,7 @@ Aucune installation nécessaire. Il suffit d'ouvrir `index.html` dans un navigat
 
 ```bash
 # Cloner le repo
-git clone https://github.com/TON_USERNAME/azertype-js.git
+git clone https://github.com/OumouBailoBarry/azertype-js.git
 
 # Ouvrir dans le navigateur
 ouvrir index.html
